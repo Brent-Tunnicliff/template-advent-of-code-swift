@@ -8,7 +8,7 @@ But feel free to use it if you want.
 
 ## Setup
 
-The contents of `Sources/Data` are in gitignore to stick to the license that states the input files are not to be publicly shared.
+The contents of `Sources/AdventOfCode/Data` are in gitignore to stick to the license that states the input files are not to be publicly shared.
 But add the downloaded files there anyway and it will work. Just note that I no longer configure these with private submodules of data, it is a manual process to populate after clone.
 
 Read and follow the below "Original readme contents" for additional instructions.
