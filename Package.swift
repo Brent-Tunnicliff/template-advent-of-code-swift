@@ -8,7 +8,7 @@ let package = Package(
         .package(url: "https://github.com/apple/swift-algorithms.git", from: "1.2.0"),
         .package(url: "https://github.com/apple/swift-collections.git", from: "1.1.4"),
         .package(url: "https://github.com/apple/swift-argument-parser.git", from: "1.5.0"),
-        .package(url: "https://github.com/Brent-Tunnicliff/swift-format-plugin", from: "2.0.0"),
+        .package(url: "https://github.com/Brent-Tunnicliff/swift-format-plugin", from: "3.0.0"),
         .package(url: "https://github.com/davecom/SwiftPriorityQueue", from: "1.4.0"),
         .package(url: "https://github.com/Brent-Tunnicliff/advent_of_code_helper", from: "0.1.0"),
     ],
